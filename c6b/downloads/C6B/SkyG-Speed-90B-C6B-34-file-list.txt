@@ -1,0 +1,9 @@
+SkyG Speed 90B, revision C6B-34: downloads, the date each file's content last changed, size and SHA-256
+
+2026-12-08   13881045  f6fdd40e1bf385f3cb8592b40fece624b1b9c61c3e3c794ff5775c7348517f69  SkyG-Speed-90B-C6B-34-User-Manual.pdf
+2026-12-08      24217  b397947bf6b988447adaa7637921b192472dcc7e4e4ab84dfba3a905cfc3429f  SkyG-Speed-90B-C6B-34-BOM.xlsx
+2026-12-08     334494  54b6f27d3cf57f96fe1dedd6352b9489ca93918dcedd1e4684b7b63db1cb6118  SkyG-Speed-90B-C6B-34-ArduPilot-Setup.pdf
+2026-12-08       2503  d018bb9ed14541460347953c0a99538deca7d3a4cd320dc7be9d0ab58b917821  SkyG-Speed-90B-C6B-34-ArduPilot.param
+2026-12-08   35570055  e100131e463adeb802b84e2151b97c9c5d28a134cfa46c1f646e17d4137e5a10  SkyG-Speed-90B-C6B-34-print-projects.zip
+2026-12-08   19809849  3ab760c9b1980ded6d8c0e71e303a6f0a6f03095ee345cdc635b1373d1532a8b  SkyG-Speed-90B-C6B-34-CAD-STEP.zip
+2026-12-08     425851  0d450c352a38017d0f41a92898ada7d5b0120b35013b365e2fd2815dfe78f079  SkyG-Speed-90B-C6B-34-Engineering.zip
